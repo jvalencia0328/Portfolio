@@ -17,70 +17,88 @@
       <button class="visit-btn">Visit GitHub</button>
     </header>
 
-    <!--About me Section-->
+    <!-- About me section -->
     <section id="about" class="about">
       <div class="about-container">
-        <img src="images/image.jpg" alt="profile picture" class="profile-pic" />
+        <img src="images/image.jpg" alt="Profile picture" class="profile-pic" />
 
         <div class="info-box">
           <div class="text">
             <h3>Hi, I'm</h3>
             <h1>Jeanluca Valencia</h1>
             <span>Aspiring Network Engineer · NOC · Cloud Support</span>
-            
+
             <p>
-               I’m a computer science student at SFSU building hands-on experience in
-               networking and AWS. Through Cisco Packet Tracer and cloud labs, I practice
-               configuring networks, troubleshooting systems, and supporting cloud
-               infrastructure.
+              I’m a computer science student at SFSU building hands-on
+              experience in networking and AWS. Through Cisco Packet Tracer and
+              cloud labs, I practice configuring networks, troubleshooting
+              systems, and supporting cloud infrastructure.
             </p>
-            
           </div>
 
-          <!--Buttons-->
           <div class="btn-group">
-            <div class="btn">Download CV</div>
-            <div class="btn">Contact Me</div>
+            <a class="btn" href="#contact">Contact Me</a>
           </div>
 
-          <!--Socials-->
           <div class="socials"></div>
         </div>
       </div>
     </section>
 
-    <!--Projects Section-->
+    <!-- Projects section -->
+
     <section id="projects" class="projects">
       <h2 class="section-title">Recent Projects</h2>
 
       <div class="project-grid">
         <div class="project-card">
-          <img src="images/project1.jpg" alt="Project 1" />
-          <h3>Project Title 1</h3>
-          <p>A brief description of the project goes here.</p>
+          <img
+            src="images/project1.jpg"
+            alt="Packet Tracer network diagram showing staff and server VLANs"
+          />
+          <h3>Small Office NOC Incident Response Lab</h3>
+          <p>
+            Built and troubleshot a small office network in Cisco Packet Tracer.
+            Configured staff and server VLANs, routing, DHCP, DNS, and HTTP,
+            then simulated service outages and restored access.
+          </p>
+          <p><strong>Tools:</strong> Cisco Packet Tracer, VLANs, DHCP, DNS</p>
           <div class="btn-group">
-            <button class="btn">Live Demo</button>
-            <button class="btn">Github Repo</button>
+            <a
+              class="btn"
+              href="https://github.com/jvalencia0328/noc-incident-response-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View GitHub Project
+            </a>
           </div>
         </div>
 
         <div class="project-card">
-          <img src="images/project2.jpg" alt="Project 2" />
-          <h3>Project Title 2</h3>
-          <p>A brief description of the project goes here.</p>
+          <img
+            src="images/project2.jpg"
+            alt="AWS ticket tracker architecture diagram"
+          />
+          <h3>Cloud Support Ticket Tracker</h3>
+          <p>
+            Built a serverless API for creating, listing, viewing, and updating
+            IT support tickets. Cognito handles sign-in, Lambda runs the Python
+            API, and DynamoDB stores the tickets.
+          </p>
+          <p>
+            <strong>Tools:</strong> AWS, API Gateway, Cognito, Lambda, DynamoDB,
+            SAM
+          </p>
           <div class="btn-group">
-            <button class="btn">Live Demo</button>
-            <button class="btn">Github Repo</button>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <img src="images/project3.jpg" alt="Project 3" />
-          <h3>Project Title 3</h3>
-          <p>A brief description of the project goes here.</p>
-          <div class="btn-group">
-            <button class="btn">Live Demo</button>
-            <button class="btn">Github Repo</button>
+            <a
+              class="btn"
+              href="https://github.com/jvalencia0328/cloud-support-ticket-tracker"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View GitHub Project
+            </a>
           </div>
         </div>
       </div>
@@ -90,17 +108,18 @@
       <div class="input-box">
         <h2 class="contact-me">Contact me</h2>
         <div class="contact-box">
-          <a href="mailto:jeanlucavalencia08@gmail.com"
-            >jeanlucavalencia08@gmail.com</a
-          >
-          <a href="https://github.com/jvalencia0328" target="_blank"
-            >GitHub Profile</a
-          >
+          <a href="mailto:jeanlucavalencia08@gmail.com">
+            jeanlucavalencia08@gmail.com
+          </a>
+          <a href="https://github.com/jvalencia0328" target="_blank">
+            GitHub Profile
+          </a>
           <a
             href="https://www.linkedin.com/in/jeanluca-valencia-965883227/"
             target="_blank"
-            >LinkedIn Profile</a
           >
+            LinkedIn Profile
+          </a>
         </div>
       </div>
     </section>
